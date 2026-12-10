@@ -69,7 +69,7 @@ const objectPages = [
     "ngc7293.html",
     "C_11.html",
     "NGC_253.html",
-    "C_44.html"
+    "C_44.html",
     "M_1.html"
 ];
 
