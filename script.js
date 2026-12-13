@@ -62,16 +62,16 @@ showLanguage(initialLanguage === "en" ? "en" : "it", false);
 // Keep this order in sync with the gallery links in index.html. Navigation is
 // built synchronously, so it does not wait for a fetch or shift the page later.
 const objectPages = [
-    "m16.html",
-    "ic1318.html",
-    "lbn182.html",
-    "m17.html",
-    "ngc7293.html",
-    "C_11.html",
-    "NGC_253.html",
-    "C_44.html",
+    "M_1.html",
     "NGC_2359.html",
-    "M_1.html"
+    "C_44.html",
+    "NGC_253.html",
+    "C_11.html",
+    "ngc7293.html",
+    "m17.html",
+    "lbn182.html",
+    "ic1318.html",
+    "m16.html"
 ];
 
 function setupObjectNavigation() {
