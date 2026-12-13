@@ -70,8 +70,8 @@ const objectPages = [
     "C_11.html",
     "NGC_253.html",
     "C_44.html",
-    "M_1.html",
-    "NGC_2359.html"
+    "NGC_2359.html",
+    "M_1.html"
 ];
 
 function setupObjectNavigation() {
